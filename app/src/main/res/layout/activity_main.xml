@@ -3,8 +3,8 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
     android:background="@color/screen_bg"
+    android:orientation="vertical"
     android:padding="16dp">
 
     <TextView
@@ -37,16 +37,16 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
                 android:gravity="center"
+                android:orientation="vertical"
                 android:padding="24dp">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
+                    android:contentDescription="Student Card"
                     android:src="@android:drawable/ic_menu_myplaces"
-                    app:tint="#12A24A"
-                    android:contentDescription="Student Card" />
+                    app:tint="#12A24A" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -73,16 +73,16 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
                 android:gravity="center"
+                android:orientation="vertical"
                 android:padding="24dp">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
+                    android:contentDescription="Courses"
                     android:src="@android:drawable/ic_menu_agenda"
-                    app:tint="#12A24A"
-                    android:contentDescription="Courses" />
+                    app:tint="#12A24A" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -109,16 +109,16 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
                 android:gravity="center"
+                android:orientation="vertical"
                 android:padding="24dp">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
+                    android:contentDescription="Attendance"
                     android:src="@android:drawable/ic_menu_my_calendar"
-                    app:tint="#12A24A"
-                    android:contentDescription="Attendance" />
+                    app:tint="#12A24A" />
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -145,16 +145,16 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
                 android:gravity="center"
+                android:orientation="vertical"
                 android:padding="24dp">
 
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
+                    android:contentDescription="Results"
                     android:src="@android:drawable/ic_menu_info_details"
-                    app:tint="#12A24A"
-                    android:contentDescription="Results" />
+                    app:tint="#12A24A" />
 
                 <TextView
                     android:layout_width="wrap_content"
